@@ -9,16 +9,31 @@
         <h2>Cart Quantity</h2>
 
         <div id="buttons">
-            <button id="quantity">Show Quantity</button>
-            <button id="cart">Add to Cart</button>
-            <button id="two">+2</button>
-            <button id="three">+3</button>
-            <button id="reset">Reset</button>
+            <button id="quantity" onclick="console.log(`Cart Quantity: ${quantity}`)">Show Quantity</button>
+
+            <button id="cart" onclick="
+                quantity += 1
+                console.log(`Cart Quantity: ${quantity}`)
+            ">Add to Cart</button>
+
+            <button id="two" onclick="
+                quantity += 2
+                console.log(`Cart Quantity: ${quantity}`)
+            ">+2</button>
+
+            <button id="three" onclick="
+                quantity += 3
+                console.log(`Cart Quantity: ${quantity}`)
+            ">+3</button>
+
+            <button id="reset" onclick="
+                quantity = 0
+                console.log(`Cart Quantity: ${quantity}`)
+            ">Reset</button>
         </div>
 
         <script>
             let quantity = 0;
-            let 
         </script>
     </body>
 </html>
