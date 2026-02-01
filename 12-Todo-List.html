@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Todo List (Arrays and Loops)</title>
+    </head>
+    <body>
+        <p>Todo List 1</p>
+        <input type="text" placeholder="Todo name" class="js-input">
+        <button class="btn" onclick="addToDo()">Add</button>
+
+        <p>Todo List 2</p>
+        <input type="text" placeholder="Todo name" class="js-input-two" onkeydown="
+            if(event.key === 'Enter') {
+                addToDoTwo()
+            }
+        ">
+        <button class="btn" onclick="addToDoTwo()">Add</button>
+        <div class="js-show-list"></div>
+
+        <script src="./scripts/11-Todo-List.js"></script>
+    </body>
+</html>
