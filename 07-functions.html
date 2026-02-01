@@ -6,9 +6,21 @@
         <title>Document</title>
     </head>
     <body>
+
+        <button id="amt" onclick=" 
+            let amount = document.getElementById('amt').innerText
+
+            calculateTax(amount)
+            
+            ">5000</button>
+
         <script>
             function fn1() {
                 console.log('hello')
+            }
+
+            function calculateTax(amount, taxPercent=0.1) {
+                console.log(amount * taxPercent)
             }
 
             fn1();
